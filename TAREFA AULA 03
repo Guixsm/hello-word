@@ -1,0 +1,38 @@
+public Class Personagem{
+    private String nome;
+    private int vida;
+    private int nivel; 
+}
+public String getNome(){
+   return nome;
+}
+public int getVida(){
+    return vida;
+}
+public int getNivel(){
+    return nivel;
+}
+public void setNome(String nome){
+    if(nome = null || nome.isEmpty()){
+        System.out.println("ERROR DE VALIDAÇÃO!");
+    } else{
+        this.nome = nome;
+        }
+   
+}
+public void setVida(int v){
+    if(v >= 0 && v <= 100){
+        this.vida = v; 
+    } else {
+        System.out.println("ERROR DE VALIDAÇÃO!");
+    }
+}
+public void setNivel(int n){
+    if(n < 1){
+        System.out.println("ERROR DE VALIDAÇÃO!");
+    } else {
+        this.nivel = n;
+    }
+}
+
+Public Static 
