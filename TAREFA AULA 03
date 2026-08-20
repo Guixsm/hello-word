@@ -1,8 +1,8 @@
-public Class Personagem{
+public class Personagem{
     private String nome;
     private int vida;
     private int nivel; 
-}
+
 public String getNome(){
    return nome;
 }
@@ -13,7 +13,7 @@ public int getNivel(){
     return nivel;
 }
 public void setNome(String nome){
-    if(nome = null || nome.isEmpty()){
+    if(nome == null || nome.isEmpty()){
         System.out.println("ERROR DE VALIDAÇÃO!");
     } else{
         this.nome = nome;
@@ -34,5 +34,23 @@ public void setNivel(int n){
         this.nivel = n;
     }
 }
+public static void main(String[] args){
+    Personagem p = new Personagem();
 
-Public Static 
+System.out.println("|===Valores Válidos===|\n");
+
+        p.setNome("Fer");
+        p.setVida(100);
+        p.setNivel(50);
+
+        System.out.println("Nome: " + p.getNome());
+        System.out.println("Vida: " + p.getVida());
+        System.out.println("Nível: " + p.getNivel());
+
+        System.out.println("\n|===Valores Inválidos===|\n");
+
+        p.setNome("");
+        p.setVida(150);
+        p.setNivel(0);
+}
+}
